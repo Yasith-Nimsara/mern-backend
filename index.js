@@ -37,7 +37,7 @@ const connectionString = "mongodb://admin:321@ac-8ag2j3s-shard-00-00.ktqjhut.mon
 
 mongoose.connect(connectionString).then(
     ()=>{
-        console.log("Database connected")
+        console.log("Database connected successfully");
     }
 ).catch(
     (err)=>{
